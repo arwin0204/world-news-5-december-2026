@@ -1,6 +1,8 @@
 # THE WORLD TODAY — Saturday, 5 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261205-blue)](https://make.fun)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/arwin0204/world-news-5-december-2026/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/arwin0204/world-news-5-december-2026/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 A one-page newspaper front page summing up the world's news of
 **Saturday, 5 December 2026** — drawn entirely in code as a 1024×1024 PNG.
@@ -42,3 +44,5 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 - Competition: `news-image-20261205` — "Sum up 5 December's world news in one image" ($100)
 - Program: `main.py` · Image: `entry.png` (1024×1024, ≤ 1 MiB)
 - License: MIT
+
+<sub>Entered on [make.fun](https://make.fun/?ref=bosowa123&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
